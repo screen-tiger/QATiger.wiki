@@ -7,10 +7,9 @@ Welcome to the QATiger wiki!
 
 ===Documentation===
 ====QATiger V1.0====
-* Download QATiger V1.0
-* QATiger quickstart
-* QATiger  
-* QATiger settings
-* Buy QATiger
+=====2 minute's quick start=====
+=====QATiger user guide=====
+=====QATiger settings=====
+=====Buy QATiger=====
 
 
